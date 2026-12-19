@@ -200,12 +200,7 @@ More pets, behaviors, customization, and platform support can come later.
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots here:
-```markdown
-![Desktop Pet](screenshots/desktop-pet.png)
-```
 
 ---
 
